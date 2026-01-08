@@ -1,0 +1,43 @@
+h1{
+    color: Black;
+    font-family: times-new-roman;
+    font-size: 24px;
+    text-align: center;
+}
+
+p{
+    color: black;
+    font-family: times-new-roman;
+    font-size: 24px;
+    text-align: center;
+} 
+
+.content{
+    max-width: 800px;
+    margin: 0 auto;   /* centers the whole block */
+    padding: 20px; 
+}
+
+.menu { 
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+.menu .menu-button{
+  background-color: green;
+  color: white;
+  min-width: 110px;
+  padding: 12px 18px;
+  text-align: center;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+}
+
+.menu .menu-button:hover {
+  background-color: lightgreen;
+}
